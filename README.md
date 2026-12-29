@@ -6,9 +6,6 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?logo=streamlit&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-From_Scratch_AI-013243?logo=numpy&logoColor=white)
 
-
-*📸 Overview tab, using the TechNova Electronics sample data.*
-
 ---
 
 ## 😟 The Problem
